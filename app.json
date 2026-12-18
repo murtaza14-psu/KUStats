@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Match Stats",
+    "slug": "match-stats",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "scheme": "matchstats",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.murtaza.statsrecorder",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B0F10",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-screen-orientation",
+      [
+        "expo-navigation-bar",
+        {
+          "visibility": "hidden"
+        }
+      ],
+      "expo-font",
+      "expo-sharing"
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "expo-navigation-bar": {
+        "hidden": true
+      },
+      "eas": {
+        "projectId": "c93a0d41-a862-416e-9f5e-93de7482bd99"
+      }
+    },
+    "owner": "m.murtazahh"
+  }
+}
